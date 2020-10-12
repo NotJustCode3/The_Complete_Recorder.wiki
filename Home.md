@@ -1,1 +1,1 @@
-Welcome to the The_Complete_Recorder wiki!
+# Welcome to the **The Complete Recorder** :studio_microphone: wiki!
