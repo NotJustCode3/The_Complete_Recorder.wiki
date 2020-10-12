@@ -1,1 +1,1 @@
-Copyrighted
+### Copyright (C) 2020 Team NotJustCode, Azeezat Lawal, Mfonisoabasi James, Shafiq Zainuddin.
