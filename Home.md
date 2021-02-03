@@ -34,4 +34,4 @@
 
   - [Scrum Reports :scroll:](https://github.com/NotJustCode3/The_Complete_Recorder/tree/main/Documentation/Scrums)
 
-  - [Github IO Webpage :spider_web:](https://notjustcode3.github.io/The_Complete_Recorder/)
+  - [Github IO Webpage :spider_web:](https://zainshafiq.github.io/NotJustCode/)
